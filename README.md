@@ -6,6 +6,8 @@ En Portfolio jag tränar med och bygger upp under min utbildning som Front-End D
 ## Tekniker som används
 * HTML - Innehåll
 * CSS - Styling och layout
+## Installation och körning
+1. Endast i live server än så länge
 ## Kommande förbättringar
 * Utveckla HTML/CSS
 * Javascript för funktioner
